@@ -1,0 +1,76 @@
+
+    body {
+      background: #f3e3d6;
+      font-family: 'Outfit', sans-serif;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      max-width: 650px;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    h2 {
+      margin-top: 35px;
+      color: #7b4634;
+    }
+
+    /* Preparation time box */
+    .prep-box {
+      background: #fde9ef;
+      padding: 15px 20px;
+      border-radius: 12px;
+      margin: 25px 0;
+    }
+
+    .prep-box ul {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    table td {
+      padding: 12px 0;
+      border-bottom: 1px solid #ddd;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .value {
+      color: #7b4634;
+      font-weight: 700;
+    }
+  
+
